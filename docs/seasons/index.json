@@ -1,5 +1,15 @@
 [
   {
+    "id": "2026-12-19-156737143",
+    "date": "2026-12-19",
+    "dry_run": false,
+    "status": "budget_stop",
+    "winner": null,
+    "usd_est_total": 0.0,
+    "calls": 200,
+    "rounds": 6
+  },
+  {
     "id": "2026-12-18-345913233",
     "date": "2026-12-18",
     "dry_run": false,
